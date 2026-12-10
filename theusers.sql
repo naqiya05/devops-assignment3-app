@@ -49,7 +49,7 @@ CREATE TABLE IF NOT EXISTS `theusers` (
 --
 
 INSERT INTO `theusers` (`user_id`, `user_email`, `user_password`, `user_type`, `user_isactive`, `user_creationdate`, `user_lastlogindate`, `user_selector`, `user_token`, `user_tokenexpiry`) VALUES
-(1, 'admin@localhost.com', 'devopsterminal', 'F', b'1', '2023-10-29 01:34:22', '2023-10-29 01:34:22', '60d285bd6f4a04fc', '160671874dbeb23bb4761120cb74cbbe14eb1c94155db69faf779dd9fe6b3a51', 1637991903);
+(1, 'naqiya.ezzy@gmail.com', 'Naqiya064', 'F', b'1', '2023-10-29 01:34:22', '2023-10-29 01:34:22', '60d285bd6f4a04fc', '160671874dbeb23bb4761120cb74cbbe14eb1c94155db69faf779dd9fe6b3a51', 1637991903);
 
 COMMIT;
 

@@ -6,7 +6,7 @@
 	//Siteroot
 	define ('siteroot','http://127.0.0.1/');
 	//Database settings
-	define('servername', '127.0.0.1:3307');
+	define('servername', 'mysql-service');
 	define('username', 'root');
 	define('password', 'root');
 	define('dbname', 'devopsterminal');
@@ -101,7 +101,7 @@
 					<div class="m-grid__item">
 						<h3 class="m-login__welcome">DevOps Terminal Exam</h3>
 						<p class="m-login__msg">
-							Deparment of Computer Science<br>Comsats University, Islamabad
+							Deparment of Computer Science<br>Comsats University, Islamabad<br><br><b>Naqiya Ezzy | FA23-BDS-064</b>
 						</p>
 					</div>
 				</div>
