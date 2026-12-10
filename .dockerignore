@@ -1,3 +1,7 @@
 .git
 Dockerfile
 Dockerfile.db
+
+tests
+results
+Jenkinsfile
